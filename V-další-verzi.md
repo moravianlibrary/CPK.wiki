@@ -1,5 +1,7 @@
 **Vylepšení**
+
 ..
 
 **Opraveno**
+
 Export záznamu
