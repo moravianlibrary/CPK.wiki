@@ -1,9 +1,10 @@
 **Vylepšení**
 
-..
+
 
 **Opraveno**
 
-Export záznamu
+* Export záznamu
+* Našeptávač
+* Responzivita vyhledávacího pole
 
-Našeptávač
