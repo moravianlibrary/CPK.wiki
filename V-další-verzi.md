@@ -5,3 +5,5 @@
 **Opraveno**
 
 Export záznamu
+
+Našeptávač
