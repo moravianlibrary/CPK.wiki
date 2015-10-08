@@ -13,3 +13,4 @@
 * přidány komentáře
 * přidány anotace z obalkyknih.cz
 * překlady - O portálu, Tento účet již máte připojený
+* zprovozněno přesměrování na přihlášení z Komentářů 
