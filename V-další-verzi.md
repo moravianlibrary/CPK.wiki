@@ -16,3 +16,4 @@
 * zprovozněno přesměrování na přihlášení z Komentářů 
 * umožnění funkce _Poslat e-mailem_ i pro nepřihlášené
 * title tagy - home page, úplné zobrazení
+* přidání mailu do profilu
