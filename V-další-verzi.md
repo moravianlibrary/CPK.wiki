@@ -15,3 +15,4 @@
 * překlady - O portálu, Tento účet již máte připojený
 * zprovozněno přesměrování na přihlášení z Komentářů 
 * umožnění funkce _Poslat e-mailem_ i pro nepřihlášené
+* title tagy - home page, úplné zobrazení
