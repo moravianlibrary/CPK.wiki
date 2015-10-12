@@ -17,4 +17,4 @@
 * umožnění funkce _Poslat e-mailem_ i pro nepřihlášené
 * title tagy - home page, úplné zobrazení, profil
 * přidání mailu do profilu
-* filtr a řazení jednotek u periodik
+* filtr a řazení jednotek u periodik 
