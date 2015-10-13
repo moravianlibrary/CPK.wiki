@@ -18,3 +18,4 @@
 * title tagy - home page, úplné zobrazení, profil
 * přidání mailu do profilu
 * filtr a řazení jednotek u periodik 
+* opravené barevné označení vypůjčených jednotek z České Třebové
