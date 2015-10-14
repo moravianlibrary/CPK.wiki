@@ -19,3 +19,4 @@
 * přidání mailu do profilu
 * filtr a řazení jednotek u periodik 
 * opravené barevné označení vypůjčených jednotek z České Třebové
+* link na e-zdroje MZK
