@@ -16,4 +16,4 @@
 * title tagy - home page, úplné zobrazení, profil
 * přidání e-mailu do profilu
 * opravené barevné označení vypůjčených jednotek z České Třebové
-* přidán linky na e-zdroje MZK
+* přidány linky na e-zdroje MZK
