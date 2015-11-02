@@ -1,5 +1,6 @@
 **Vylepšení**
 * text "Zkuste získat" u neznámé dostupnosti z 856
+* podpole $c z 967 se už neindexuje do fasety Téma
 
 **Opraveno**
 * přidán stav objednávky a rezervace z MZK
