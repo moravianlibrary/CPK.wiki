@@ -8,3 +8,4 @@
 * link do SFX z MZK i u Souborného katalogu
 * překlad stavu rezervací a objednávek MZK
 * už nemizi nastavení "Počet výsledků na stránku" a "Seřadit podle" při kliknutí na autora
+* určování typu dokumentu video podle g v návěští
