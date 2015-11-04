@@ -9,3 +9,4 @@
 * překlad stavu rezervací a objednávek MZK
 * už nemizi nastavení "Počet výsledků na stránku" a "Seřadit podle" při kliknutí na autora
 * určování typu dokumentu video podle g v návěští
+* překlad "Zkrácený záznam pro tisk" a "Plný záznam pro tisk" v Exportu záznamu
