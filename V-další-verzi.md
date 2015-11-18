@@ -1,10 +1,9 @@
 **Vylepšení**
 * text "Zkuste získat" u neznámé dostupnosti z 856
 * podpole $c z 967 se už neindexuje do fasety Téma
-* Souborný katalog se v _Nalezeno zde:_ zobrazuje jako poslední
 * přesunutí faset a menu v Mém účtu doleva
 * zpřehlednění Podobných jednotek
-* řazení ČNB a CASLIN v "Nalezeno zde" jako poslední
+* řazení ČNB a CASLIN v _Nalezeno zde_ jako poslední
 
 **Opraveno**
 * přidán stav objednávky a rezervace z MZK
