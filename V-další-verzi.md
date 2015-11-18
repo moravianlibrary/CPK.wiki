@@ -4,6 +4,7 @@
 * Souborný katalog se v _Nalezeno zde:_ zobrazuje jako poslední
 * přesunutí faset a menu v Mém účtu doleva
 * zpřehlednění Podobných jednotek
+* řazení ČNB a CASLIN v "Nalezeno zde"
 
 **Opraveno**
 * přidán stav objednávky a rezervace z MZK
