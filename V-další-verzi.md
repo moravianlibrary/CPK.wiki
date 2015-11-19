@@ -14,6 +14,6 @@
 * určování typu dokumentu video podle g v návěští
 * překlad _Zkrácený záznam pro tisk_ a _Plný záznam pro tisk_ v Exportu záznamu
 * Kramérius -> Kramerius
-
+* při změně počtu výsledků na stránku už nemizí filtry 
 
 
