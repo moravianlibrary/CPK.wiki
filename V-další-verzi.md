@@ -1,18 +1,18 @@
 **Vylepšení**
-* text "Zkuste získat" u neznámé dostupnosti z 856
-* podpole $c z 967 se už neindexuje do fasety Téma
-* přesunutí faset a menu v Mém účtu doleva
-* zpřehlednění Podobných jednotek
+* text _Zkuste získat_ u neznámé dostupnosti z 856
+* podpole $c z 967 se už neindexuje do fasety _Téma_
+* přesunutí faset a menu v _Mém účtu_ doleva
+* zpřehlednění _Podobných jednotek_
 * řazení ČNB a CASLIN v _Nalezeno zde_ jako poslední
 
 **Opraveno**
 * přidán stav objednávky a rezervace z MZK
-* poslat kopii odesílateli v Poslat mailem
+* poslat kopii odesílateli v _Poslat mailem_
 * link do SFX z MZK i u Souborného katalogu
 * překlad stavu rezervací a objednávek MZK
-* už nemizi nastavení "Počet výsledků na stránku" a "Seřadit podle" při kliknutí na autora
+* mizicí nastavení _Počet výsledků na stránku_ a _Seřadit podle_ při kliknutí na autora
 * určování typu dokumentu video podle g v návěští
-* překlad "Zkrácený záznam pro tisk" a "Plný záznam pro tisk" v Exportu záznamu
+* překlad _Zkrácený záznam pro tisk_ a _Plný záznam pro tisk_ v Exportu záznamu
 * Kramérius -> Kramerius
 
 
