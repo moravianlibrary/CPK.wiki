@@ -4,7 +4,7 @@
 * přesunutí faset a menu v _Mém účtu_ doleva
 * zpřehlednění _Podobných jednotek_
 * řazení ČNB a CASLIN v _Nalezeno zde_ jako poslední
-* ikona a popis typu dokumentu doprava
+* ikona a popis typu dokumentu doleva
 
 **Opraveno**
 * přidán stav objednávky a rezervace z MZK
