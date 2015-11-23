@@ -7,6 +7,7 @@
 * ikona a popis typu dokumentu doleva
 * faseta Žánr jako poslední
 * Poslat e-mailem a Uložit hledání přesunuto nahoru
+* překlad Tipů pro vyhledávání v Pokročilém vyhledávání
 
 **Opraveno**
 * přidán stav objednávky a rezervace z MZK
