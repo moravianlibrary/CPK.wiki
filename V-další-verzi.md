@@ -6,7 +6,7 @@
 * řazení ČNB a CASLIN v _Nalezeno zde_ jako poslední
 * ikona a popis typu dokumentu doleva
 * faseta Žánr jako poslední
-
+* Poslat e-mailem a Uložit hledání přesunuto nahoru
 
 **Opraveno**
 * přidán stav objednávky a rezervace z MZK
