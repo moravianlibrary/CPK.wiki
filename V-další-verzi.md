@@ -8,6 +8,9 @@
 * faseta Žánr jako poslední
 * Poslat e-mailem a Uložit hledání přesunuto nahoru
 * překlad Tipů pro vyhledávání v Pokročilém vyhledávání
+* odkazy v Žádné výsledky
+* klikatelná + v Pokročilém vyhledávání
+
 
 **Opraveno**
 * přidán stav objednávky a rezervace z MZK
