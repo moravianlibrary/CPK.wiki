@@ -10,7 +10,7 @@
 * překlad Tipů pro vyhledávání v Pokročilém vyhledávání
 * odkazy v Žádné výsledky
 * klikatelná + v Pokročilém vyhledávání
-
+* proklikatelná Témata v úplném zobrazení
 
 **Opraveno**
 * přidán stav objednávky a rezervace z MZK
