@@ -24,5 +24,5 @@
 * Kramérius -> Kramerius
 * při změně počtu výsledků na stránku už nemizí filtry 
 * zobrazení témat jednotlivě v úplném zobrazení
-* IE - v pokročilém vyhledávání se při přidání vyhledávacího pole už nekopíruje první
+* Internet Explorer - v pokročilém vyhledávání se při přidání vyhledávacího pole už nekopíruje první
 * proklikatelná Témata v úplném zobrazení
