@@ -10,9 +10,8 @@
 * překlad Tipů pro vyhledávání v Pokročilém vyhledávání
 * odkazy v Žádné výsledky
 * klikatelná + v Pokročilém vyhledávání
-* proklikatelná Témata v úplném zobrazení
 * zobrazení Témat z Dublin Core https://cpk-front.mzk.cz/Record/kram-nkp.uuid:48220bc0-4294-11e2-b246-005056827e52
-
+* našeptávač našeptává název a autora
 
 **Opraveno**
 * přidán stav objednávky a rezervace z MZK
@@ -26,3 +25,4 @@
 * při změně počtu výsledků na stránku už nemizí filtry 
 * zobrazení témat jednotlivě v úplném zobrazení
 * IE - v pokročilém vyhledávání se při přidání vyhledávacího pole už nekopíruje první
+* proklikatelná Témata v úplném zobrazení
