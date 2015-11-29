@@ -28,9 +28,9 @@
 * proklikatelná Témata v úplném zobrazení
 
 **Nově zapojené knihovny a zdroje**
-Databáze prvotisků, starých tisků a map 1450-1800
-Databáze knihovnické literatury
-Open Library
+* Databáze prvotisků, starých tisků a map 1450-1800
+* Databáze knihovnické literatury
+* Open Library
 
-Krajská vědecká knihovna v Liberci
-Jihočeská vědecká knihovna v Českých Budějovicích
+* Krajská vědecká knihovna v Liberci
+* Jihočeská vědecká knihovna v Českých Budějovicích
