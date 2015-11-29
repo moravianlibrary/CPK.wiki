@@ -10,7 +10,7 @@
 * překlad Tipů pro vyhledávání v Pokročilém vyhledávání
 * odkazy v Žádné výsledky
 * klikatelná + v Pokročilém vyhledávání
-* zobrazení Témat z Dublin Core https://cpk-front.mzk.cz/Record/kram-nkp.uuid:48220bc0-4294-11e2-b246-005056827e52
+* zobrazení Témat z Dublin Core
 * našeptávač našeptává název, autora a témata
 
 **Opraveno**
@@ -26,3 +26,11 @@
 * zobrazení témat jednotlivě v úplném zobrazení
 * Internet Explorer - v pokročilém vyhledávání se při přidání vyhledávacího pole už nekopíruje první
 * proklikatelná Témata v úplném zobrazení
+
+**Nově zapojené knihovny a zdroje**
+Databáze prvotisků, starých tisků a map 1450-1800
+Databáze knihovnické literatury
+Open Library
+
+Krajská vědecká knihovna v Liberci
+Jihočeská vědecká knihovna v Českých Budějovicích
