@@ -13,6 +13,7 @@
 * zobrazení Témat z Dublin Core
 * našeptávač našeptává název, autora a témata
 * v pokročilém vyhledávání odstraněny vrchní _Vyčistit_ a _Hledat_
+* Žádné výsledky - odkaz na Google a JIB obsahuje vyhledávací dotaz 
 
 **Opraveno**
 * přidán stav objednávky a rezervace z MZK
