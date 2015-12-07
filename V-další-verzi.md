@@ -1,5 +1,6 @@
 Vylepšení
 * řazení v Nalezeno zde i při vybrání města
+* rozbalování fasety Zdroje v pokročilém vyhledávání
 
 
 Opraveno
