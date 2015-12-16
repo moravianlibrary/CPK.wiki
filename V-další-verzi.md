@@ -3,6 +3,7 @@ Vylepšení
 * rozbalování fasety Zdroje v pokročilém vyhledávání
 * křížek pro vymazání obsahu vyhledávacího pole jedním klikem
 * obálka z výsledků vyhledávání odkazuje na záznam
+* faseta Země vydání v Pokročilém vyhledávání
 
 Opraveno
 * v Historii vyhledávání odstraněn Můj účet i u nepřihlášeného uživatele
