@@ -5,6 +5,7 @@ Vylepšení
 * obálka z výsledků vyhledávání odkazuje na záznam
 * faseta Země vydání v Pokročilém vyhledávání
 * v úplném zobrazení zrušena možnost Vytvořit citaci
+* kalendář ve Vytvoření rezervace
 
 Opraveno
 * v Historii vyhledávání odstraněn Můj účet i u nepřihlášeného uživatele
