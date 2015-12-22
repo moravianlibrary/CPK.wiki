@@ -6,7 +6,7 @@ Vylepšení
 * faseta Země vydání v Pokročilém vyhledávání
 * v úplném zobrazení zrušena možnost Vytvořit citaci
 * kalendář ve Vytvoření rezervace
-* Nastavení v Mém účtu - citační styl 
+* Nastavení v Mém účtu - citační styl, Seřadit podle a Zobrazit po 
 
 Opraveno
 * v Historii vyhledávání odstraněn Můj účet i u nepřihlášeného uživatele
