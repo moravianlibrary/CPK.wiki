@@ -14,4 +14,3 @@ Opraveno
 * responzivní roletka pro výběr knihovny v úplném zobrazení
 * TABovatelné Podobné jednotky, obálka odkazuje na záznam
 * po kliknutí na našeptaný výraz rovnou proběhne hledání
-* faseta Země vydání v pokročilém vyhledávání
