@@ -8,6 +8,7 @@ Vylepšení
 * kalendář ve Vytvoření rezervace
 * Nastavení v Mém účtu - citační styl, Seřadit podle a Zobrazit po 
 * vyzdvihnutí některých jazyků ve fasetě Jazyk v pokročilém vyhledávání
+* možnost úpravy vyhledávacího dotazu v pokročilém vyhledávání
 
 Opraveno
 * v Historii vyhledávání odstraněn Můj účet i u nepřihlášeného uživatele
