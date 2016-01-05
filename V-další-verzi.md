@@ -16,3 +16,4 @@ Opraveno
 * responzivní roletka pro výběr knihovny v úplném zobrazení
 * TABovatelné Podobné jednotky, obálka odkazuje na záznam
 * po kliknutí na našeptaný výraz rovnou proběhne hledání
+* obálka u více titulů pod jedním záznamem ve Výpůjčkách
