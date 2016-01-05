@@ -9,6 +9,7 @@ Vylepšení
 * Nastavení v Mém účtu - citační styl, Seřadit podle a Zobrazit po 
 * vyzdvihnutí některých jazyků ve fasetě Jazyk v pokročilém vyhledávání
 * možnost úpravy vyhledávacího dotazu v pokročilém vyhledávání
+* "Upravit toto pokročilé vyhledávání" v každém záznamu
 
 Opraveno
 * v Historii vyhledávání odstraněn Můj účet i u nepřihlášeného uživatele
