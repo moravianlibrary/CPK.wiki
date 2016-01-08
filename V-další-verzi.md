@@ -15,6 +15,7 @@ Vylepšení
 * popisky vyhledávacího pole v Pokročilém vyhledávání
 * volba jazyka obsahuje hodnotu
 * Tipy pro vyhledávání - přidání ikony a přebarvení na modrou barvu
+* upravený design Pokročilého vyhledávání
 
 Opraveno
 * v Historii vyhledávání odstraněn Můj účet i u nepřihlášeného uživatele
