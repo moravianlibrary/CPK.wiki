@@ -10,6 +10,11 @@ Vylepšení
 * vyzdvihnutí některých jazyků ve fasetě Jazyk v pokročilém vyhledávání
 * možnost úpravy vyhledávacího dotazu v pokročilém vyhledávání
 * "Upravit toto pokročilé vyhledávání" v každém záznamu
+* zvýraznění názvu jednotky v úplném zobrazení
+* popisek vyhledávacího pole
+* popisky vyhledávacího pole v Pokročilém vyhledávání
+* volba jazyka obsahuje hodnotu
+* Tipy pro vyhledávání - přidání ikony a přebarvení na modrou barvu
 
 Opraveno
 * v Historii vyhledávání odstraněn Můj účet i u nepřihlášeného uživatele
