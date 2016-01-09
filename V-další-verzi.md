@@ -3,7 +3,7 @@ Vylepšení
 * křížek pro vymazání obsahu vyhledávacího pole jedním klikem
 * obálka z výsledků vyhledávání odkazuje na záznam
 * faseta Země vydání v Pokročilém vyhledávání
-* v úplném zobrazení zrušena možnost Vytvořit citaci
+* citace přesunuty do Vytvořit citaci
 * kalendář ve Vytvoření rezervace
 * Nastavení v Mém účtu - citační styl, Seřadit podle a Zobrazit po 
 * vyzdvihnutí některých jazyků ve fasetě Jazyk v pokročilém vyhledávání
