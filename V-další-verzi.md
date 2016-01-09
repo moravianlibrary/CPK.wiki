@@ -15,7 +15,7 @@ Vylepšení
 * volba jazyka obsahuje hodnotu
 * Tipy pro vyhledávání - přidání ikony a přebarvení na modrou barvu
 * upravený design Pokročilého vyhledávání
-* Notifikace - zatím prototyp, budeme dále vylepšovat
+* Notifikace - zatím první verze, budeme dále upravovat
 
 Opraveno
 * v Historii vyhledávání odstraněn Můj účet i u nepřihlášeného uživatele
