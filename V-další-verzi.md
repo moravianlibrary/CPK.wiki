@@ -8,6 +8,7 @@ Vylepšení
 * přidání permalinku záznamu do úplného zobrazení
 * omezení našeptávače zapnutými fasetami
 * přidání informace o zdrojovém dokumentu do výsledků vyhledávání
+* tlačítko **Hledat** lze otevřít v nové záložce
 
 
 
