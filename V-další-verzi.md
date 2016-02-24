@@ -9,6 +9,7 @@ Vylepšení
 * omezení našeptávače zapnutými fasetami
 * přidání informace o zdrojovém dokumentu do výsledků vyhledávání
 * tlačítko **Hledat** lze otevřít v nové záložce
+* odstraněna drobečková navigace z výsledků vyhledávání a úplného zobrazení
 
 
 
