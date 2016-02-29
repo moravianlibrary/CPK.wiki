@@ -10,7 +10,7 @@ Vylepšení
 * přidání informace o zdrojovém dokumentu do výsledků vyhledávání
 * tlačítko **Hledat** lze otevřít v nové záložce
 * odstraněna drobečková navigace z výsledků vyhledávání a úplného zobrazení
-
+* smazání některých hodnot z fasety _Způsob získání_
 
 
 
