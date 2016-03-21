@@ -1,3 +1,6 @@
+v2.6.0czenda
+
+
 Opraveno
 * sjednocení popisu typu dokumentu v _Oblíbených_ a _Rezervacích a objednávkách_ se zbytkem portálu
 
