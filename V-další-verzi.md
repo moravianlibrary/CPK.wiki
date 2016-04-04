@@ -19,7 +19,7 @@ Vylepšení
 
 * redesign fasety Instituce a pokročilého vyhledávání
 * asynchronní dotahování faset 
-
+* odstraněny duplicitní jednotky a záznamy ze Souborného katalogu
 
 
 
