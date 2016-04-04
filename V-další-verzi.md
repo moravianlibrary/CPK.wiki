@@ -17,7 +17,8 @@ Vylepšení
 * smazání některých hodnot z fasety _Způsob získání_
 * úprava patičky, přidáno _Projekty knihoven_, _Služby knihoven_, _Nejvýznamnější projekty knihoven_, _Knihovny zvou malé čtenáře_ a _Milníky ve vývoji portálu Knihovny.cz_ (do budoucna budou v samostatném sloupci)
 
-
+* redesign fasety Instituce a pokročilého vyhledávání
+* asynchronní dotahování faset 
 
 
 
