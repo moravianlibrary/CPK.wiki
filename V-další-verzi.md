@@ -1,4 +1,4 @@
-v2.6.0czenda
+v2.6.1czenda
 
 
 Opraveno
