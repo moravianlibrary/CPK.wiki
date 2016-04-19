@@ -20,6 +20,6 @@ Vylepšení
 * záložky "MARC/UNIMARC" a "Dublin Core" v úplném zobrazení přejmenovány na "Metadata"
 * redesign fasety Instituce a pokročilého vyhledávání
 * asynchronní dotahování faset 
-* odstraněny duplicitní jednotky a záznamy ze Souborného katalogu
+* odstraněny duplicitní jednotky a záznamy ze Souborného katalogu, která nám posílají přímo zapojené knihovny
 * úpravy textace portálu podle MKP
 * zrušeny fasety _Edice_ a _Období_
