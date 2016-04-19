@@ -22,3 +22,4 @@ Vylepšení
 * asynchronní dotahování faset 
 * odstraněny duplicitní jednotky a záznamy ze Souborného katalogu
 * úpravy textace portálu podle MKP
+* zrušeny fasety _Edice_ a _Období_
