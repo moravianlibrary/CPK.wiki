@@ -16,7 +16,7 @@ Vylepšení
 * faseta _Způsob získání_/_Dostupnost_ přejmenována na _Typ výpůjčky_
 * smazání některých hodnot z fasety _Typ výpůjčky_
 * úprava patičky, přidáno _Projekty knihoven_, _Služby knihoven_, _Nejvýznamnější projekty knihoven_, _Knihovny zvou malé čtenáře_ a _Milníky ve vývoji portálu Knihovny.cz_ do nového sloupce _O knihovnách_
-* záložky "MARC/UNIMARC" a "Dublin Core" v úplném zobrazení přejmenovány na "Metadata"
+* záložky _MARC/UNIMARC_ a _Dublin Core_ v úplném zobrazení přejmenovány na _Metadata_
 * redesign pokročilého vyhledávání, nově se zobrazuje nad výsledky vyhledávání, ne na samostatné stránce
 * asynchronní dotahování faset 
 * odstraněny duplicitní jednotky a záznamy ze Souborného katalogu, která nám posílají přímo zapojené knihovny
