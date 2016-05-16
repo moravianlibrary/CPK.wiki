@@ -7,7 +7,6 @@ Opraveno
 
 Vylepšení
 * přesunutí roletky pro výběr instituce v úplném zobrazení nad Jednotky
-* točící se kolečko při přepínání formátu citace
 * přidání permalinku záznamu do úplného zobrazení
 * omezení našeptávače zapnutými fasetami
 * přidání informace o zdrojovém dokumentu do výsledků vyhledávání
