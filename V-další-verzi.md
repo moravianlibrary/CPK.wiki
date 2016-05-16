@@ -24,9 +24,9 @@ Vylepšení
 * zrušeny fasety _Edice_ a _Období_
 * obohacování o autority u autorů, korporací, akcí, témat a žánrů
 * první část úklidu fasety Vydavatel
-* 100 krásných záznamů - na prázdný dotaz zobrazujeme 100 vybraných záznamů s obálkami
 * vyčlenění fasety Instituce a úprava její funkčnosti
 * historie výpůjček pro Alephy (plánovaná úprava zobrazení a proklik na záznam)
 * odkaz zpět na výsledky hledání v úplném zobrazení
 * možnost uložit si oblíbené zdroje ve fasetě Instituce
+* 100 krásných záznamů - na prázdný dotaz zobrazujeme 100 vybraných záznamů s obálkami
 * fulltexty?
