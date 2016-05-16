@@ -1,4 +1,4 @@
-v2.7.0discovery
+v2.7.0jelen
 
 Filtr instituce 
 * faseta instituce byla zcela přepracována
