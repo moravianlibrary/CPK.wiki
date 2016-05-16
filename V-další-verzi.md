@@ -37,7 +37,7 @@ Data
 Úvodní strana portálu 
 * vyplněny šablony budoucích seznamů nejzajímavější literatury, novinek a akcí knihoven
 
- Patička
+Patička
 * úprava patičky
 * doplnění článků o portálu a knihovnách do patičky (děkujeme MKP za  jejich vytvoření)
 
