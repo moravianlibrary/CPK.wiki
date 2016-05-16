@@ -1,6 +1,7 @@
 v2.6.1czenda + v2.7.0discovery
-
-
+* a
+* * b
+* * * c
 Opraveno
 * sjednocení popisu typu dokumentu v _Oblíbených_ a _Rezervacích a objednávkách_ se zbytkem portálu
 * přidány některé anglické překlady 
