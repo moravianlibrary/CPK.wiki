@@ -27,6 +27,6 @@ Vylepšení
 * vyčlenění fasety Instituce a úprava její funkčnosti
 * historie výpůjček pro Alephy (plánovaná úprava zobrazení a proklik na záznam)
 * odkaz zpět na výsledky hledání v úplném zobrazení
-* možnost uložit si oblíbené zdroje ve fasetě Instituce
+* možnost uložit si oblíbené zdroje ve fasetě Instituce, možnost vybráni nejbližších (ve vývoji)
 * 100 krásných záznamů - na prázdný dotaz zobrazujeme 100 vybraných záznamů s obálkami
 * fulltexty?
