@@ -44,7 +44,7 @@ Patička
 Služby pro registrovaného uživatele
 * historie výpůjček pro Alephy (plánovaná úprava zobrazení a proklik na záznam)
 * možnost uložit si oblíbené zdroje ve fasetě Instituce
-* úprava přihlašovacíha okno, historie posledních přihlášení
+* úprava přihlašovacího okna, historie posledních přihlášení
 
 Vzhled
 * sjednocení a úprava barev, fontů, ikon a řádkování
