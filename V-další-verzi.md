@@ -1,10 +1,10 @@
-v2.7.0jelen
+# Novinky v2.7.0jelen
 
 Filtr instituce 
 * faseta instituce byla zcela přepracována
 * výběr zvolených zdrojů (institucí) neprobíhá okamžitě po zvolení jednoho zdroje, ale teprve po zvolení volby _Aktualizovat výsledky_, tato změna závažným způsobem ušetří jak výkon serveru, tak dobu čekání na odpověď a přepočítávání výsledků dotazu
-* přihlášený uživatel má možnost ve filtru Instituce přepínat mezi dvěma volbami - mé registrované knihovny / mé oblíbené zdroje. Oblíbené zdroje může uložit do svých preferencí.
-* do budoucna chystáme ještě možnost využití geolokace pro výběr nejbližších knihoven, která bude fungovat i pro nepřihlášené uživatele 
+* přihlášený uživatel má možnost ve filtru Instituce přepínat mezi dvěma volbami - mé registrované knihovny / mé oblíbené zdroje. Oblíbené zdroje může ukládat do svých preferencí.
+* geolokace pro výběr nejbližších knihoven (zatím ve vývoji)
 
 Hledání a filtrování
 * redesign celého mechanismu vyhledání včetně pokročilého hledání ve snaze sjednotit a zjednodušit celý proces použití portálu
@@ -33,9 +33,6 @@ Data
 * odstraněny duplicitní jednotky a záznamy ze Souborného katalogu, která nám posílají přímo zapojené knihovny
 * odfiltrovány všechny zdroje, které ještě nejsou z nějakého důvodu zapojeny komplexně (eduID, NCIP, API, …)
 * zaindexovány fulltexty z Národní digitální knihovny
-
-Úvodní strana portálu 
-* vyplněny šablony budoucích seznamů nejzajímavější literatury, novinek a akcí knihoven
 
 Patička
 * úprava patičky
