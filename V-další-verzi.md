@@ -2,9 +2,9 @@
 
 Filtr instituce 
 * faseta instituce byla zcela přepracována
-* výběr zvolených zdrojů (institucí) neprobíhá okamžitě po zvolení jednoho zdroje, ale teprve po zvolení volby _Aktualizovat výsledky_, tato změna závažným způsobem ušetří jak výkon serveru, tak dobu čekání na odpověď a přepočítávání výsledků dotazu
+* výběr zvolených zdrojů (institucí) neprobíhá okamžitě po zvolení jednoho zdroje, ale teprve po kliknutí na _Aktualizovat výsledky_. Tato změna závažným způsobem snižuje nároky výkon serveru a tedy i dobu odezvy serveru při přepočítávání výsledků dotazu
 * přihlášený uživatel má možnost ve filtru Instituce přepínat mezi dvěma volbami - mé registrované knihovny / mé oblíbené zdroje. Oblíbené zdroje může ukládat do svých preferencí.
-* geolokace pro výběr nejbližších knihoven (zatím ve vývoji)
+* geolokace pro výběr nejbližších knihoven ( je ve vývoji)
 
 Hledání a filtrování
 * redesign celého mechanismu vyhledání včetně pokročilého hledání ve snaze sjednotit a zjednodušit celý proces použití portálu
@@ -14,13 +14,13 @@ Hledání a filtrování
 * obohacování o nepreferované termíny z báze Národních autority u autorů, korporací, akcí, témat a žánrů
 
 Fasety
-* otevírání i hierarchických faset do samostatného tabu
+* při otevírání do samostatného tabu zůstanou i hierarchické fasety rozbalené tak jak byly v původním okně 
 * smazání některých hodnot z fasety _Typ výpůjčky_
 * úprava různých zápisů nejčastějších hodnot ve fasetě Vydavatel (issue 22 a 20)
 * zrušeny fasety _Edice_ a _Období_
 
 Zobrazení výsledků
-* na prázdný dotaz portál vrací předvybraný set “líbivých záznamů”
+* na prázdný dotaz portál vrací na začátku  seznamu výsledků předvybraný set “hezkých" záznamů
 * přidání informace o zdrojovém dokumentu do výsledků vyhledávání (issue 89)
 
 Zobrazení úplného záznamu
@@ -30,16 +30,16 @@ Zobrazení úplného záznamu
 * odkaz zpět na výsledky hledání (issue 81)
 
 Data
-* odstraněny duplicitní jednotky a záznamy ze Souborného katalogu, která nám posílají přímo zapojené knihovny
-* odfiltrovány všechny zdroje, které ještě nejsou z nějakého důvodu zapojeny komplexně (eduID, NCIP, API, …)
-* zaindexovány fulltexty z Národní digitální knihovny
+* odstraněny duplicitní jednotky a záznamy ze Souborného katalogu u přímo zapojených knihoven
+* odfiltrovány všechny zdroje, které ještě nejsou z nějakého důvodu zapojeny komplexně (tj. včetně eduID, NCIP, API, …)
+* zaindexovány fulltexty z Národní digitální knihovny (tj. Kramerius MZK)
 
 Patička
 * úprava patičky
 * doplnění článků o portálu a knihovnách do patičky (děkujeme MKP za  jejich vytvoření)
 
 Služby pro registrovaného uživatele
-* historie výpůjček pro Alephy (plánovaná úprava zobrazení a proklik na záznam)
+* historie výpůjček pro Alephy (v plánu ještě úprava zobrazení a proklik na záznam)
 * možnost uložit si oblíbené zdroje ve fasetě Instituce
 * úprava přihlašovacího okna, historie posledních přihlášení
 
