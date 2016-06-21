@@ -3,4 +3,8 @@ Vylepšení
 * dotazování na obálky i přes EAN
 * přidání _Oblíbených autorů_ a _Víte, že..._ na homepage
 * zobrazení jména uživatele místo _Můj účet_
-* úprava chybovéh hlášky v _Historii výpůjček_, když daná knihovna tuto službu neposkytuje
+* úprava chybové hlášky v _Historii výpůjček_, když daná knihovna tuto službu neposkytuje
+* přidány záznamy autorit (plánujeme další úpravy - př. relevance při hledání, ikona, ...)
+
+
+
