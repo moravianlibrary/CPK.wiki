@@ -1,4 +1,5 @@
 Vylepšení
+např.:
 * změna designu _Zobrazit x na stránku_ a _Řadit dle x_
 * dotazování na obálky i přes EAN
 * přidání _Oblíbených autorů_ a _Víte, že..._ na homepage
