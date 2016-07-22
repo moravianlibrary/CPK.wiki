@@ -14,3 +14,4 @@ P&R
 * odkazy v tabu E-verze se otevírají v novém okně
 * zrušeny notifikace u nepřihlášeného uživatele
 * Použít u časové osy
+* větší padding v přihlašovacím okně mezi institucemi a ve výsledcích vyhledávání mezi záznamy
