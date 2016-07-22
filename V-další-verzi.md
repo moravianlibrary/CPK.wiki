@@ -1,5 +1,6 @@
 
 * indexace obsahů dokumentů přes API 3.1 Obálek knih
+
 P&R
 * na homepage přestylování odkazu na Pokročilé vyhledávání
 * historie vyhledávání přesunuta pod dropdown se jménem uživatele
