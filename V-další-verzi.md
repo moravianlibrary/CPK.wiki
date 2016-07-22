@@ -1,7 +1,14 @@
 
 * indexace obsahů dokumentů přes API 3.1 Obálek knih
-* P&R - na homepage přestylování odkazu na Pokročilé vyhledávání
+P&R
+* na homepage přestylování odkazu na Pokročilé vyhledávání
 * historie vyhledávání přesunuta pod dropdown se jménem uživatele
+* odkaz na odhlášení přesunut pod dropdown se jménem uživatele
 * tab Jednotky přejmenován na Půjčit
 * odstraněna drobečková navigace z menu uživatele
 * logo odkazuje na homepage i u přihlášeného uživatele
+* zjemňující hláška v našeptávači
+* Katalog/knihovna v úplném zobrazení přejmenováno na Instituce
+* Oblíbené knihovny přejmenované na Preferované
+* odkazy v tabu E-verze se otevírají v novém okně
+* zrušeny notifikace u nepřihlášeného uživatele
