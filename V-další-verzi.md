@@ -16,3 +16,5 @@ P&R
 * Použít u časové osy
 * větší padding v přihlašovacím okně mezi institucemi a ve výsledcích vyhledávání mezi záznamy
 * přestylování tabů v úplném zobrazení
+* Oblíbené knihovny přejmenované na Preferované
+* oprava exportu záznamů v úplného zobrazení
