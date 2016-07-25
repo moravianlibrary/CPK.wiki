@@ -19,3 +19,4 @@ P&R
 * Oblíbené knihovny přejmenované na Preferované
 * oprava exportu záznamů v úplného zobrazení
 * zrušeny Události
+* k logu přidán claim, verze v patičce
