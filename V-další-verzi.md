@@ -18,3 +18,4 @@ P&R
 * přestylování tabů v úplném zobrazení
 * Oblíbené knihovny přejmenované na Preferované
 * oprava exportu záznamů v úplného zobrazení
+* zrušeny Události
