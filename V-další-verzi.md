@@ -17,6 +17,7 @@ P&R
 * větší padding v přihlašovacím okně mezi institucemi a ve výsledcích vyhledávání mezi záznamy
 * přestylování tabů v úplném zobrazení
 * Oblíbené knihovny přejmenované na Preferované
-* oprava exportu záznamů v úplného zobrazení
+* oprava exportu záznamů v úplném zobrazení
 * zrušeny Události
 * k logu přidán claim, verze v patičce
+* notifikace pouze pro přihlášené uživatele, změna ikony - místo zvonečku vykřičník, který se zobrazí pouze, když má uživatel notifikaci s počtem
