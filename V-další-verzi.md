@@ -22,3 +22,4 @@ P&R
 * zrušeny Události
 * k logu přidán claim, verze v patičce
 * notifikace pouze pro přihlášené uživatele, změna ikony - místo zvonečku vykřičník, který se zobrazí pouze, když má uživatel notifikaci s počtem
+* méně výrazná aktuální dostupnost (př. Dostupné, Rezervované)
