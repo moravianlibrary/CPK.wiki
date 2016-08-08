@@ -1,5 +1,6 @@
 
 * indexace obsahů dokumentů přes API 3.1 Obálek knih
+* zvětšení rozklikávátek faset
 
 P&R
 * na homepage přestylování odkazu na Pokročilé vyhledávání
