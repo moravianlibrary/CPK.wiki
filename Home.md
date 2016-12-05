@@ -24,9 +24,6 @@ Ale jak toho dosáhnout? Postup lze shrnout do následujících kroků:
 
 Komunikace je důležitá. **Nerozpakujte se nás ptát, kdykoliv si během procesu zapojování Vaší knihovny nebudete jistí následujícím krokem.** Nejlepších výsledků lze dosáhnout právě tehdy, když budeme všichni vědět, co od sebe navzájem očekáváme.  
 
-&nbsp;  
-Tento systém nám zpřehlední komunikaci se zapojujícími se knihovnami a pomůže urychlit řešení Vašich dotazů a připomínek.
-
 | Vidíte v tomto návodu nějakou chybu, překlep, neplatný odkaz apod.? Ohlašte nám to [založením issue](../issues/). Děkujeme.  |
 | :-----: |
 
