@@ -1,6 +1,15 @@
-* "Zkuste získat" -> "Neznámá dostupnost"
 * odebrání řazení podle autora z Oblíbených
 * do patičky přidán odkaz na projekt.knihovny.cz
-* rozdělení typu dokumentu E-zdroje na Počítačové nosiče a online
 * operátor NOT se nezobrazuje, pokud je pouze jedna vyhledávací skupina
-* 
+* přidány patenty
+* vy výsledcích vyhledávání se před úryvkem zobrazuje "Nalezeno v plném textu:" a "Nalezeno v obsahu:"
+* zvýraznění online ve fasetě Typ výpůjčky 
+* odstranění záložky Koupit
+* odstranění interpunkce ve fasetě Autor, která způsobovala duplicity
+
+podle požadavků Expertního týmu:
+* zrušena možnost přihlašování se přes univerzity
+* ve fasetě Autor jsou pouze personální autory
+* faseta Typ dokumentu je OR
+* rozdělení typu dokumentu E-zdroje na Počítačové nosiče a online
+* Zkuste získat -> Neznámá dostupnost
