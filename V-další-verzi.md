@@ -7,7 +7,8 @@
 * odstranění interpunkce ve fasetě Autor, která způsobovala duplicity
 * patička - přidáno "Pro média" a "Propagační materiály" s vyhledávacím oknem
 
-podle požadavků Expertního týmu:
+* úprava deduplikace - pro články, přidání deduplikačního klíče EAN pro zvukové dokumenty, přidání alternativního názvového klíče s a bez podnázvu
+
 * zrušena možnost přihlašování se přes univerzity
 * ve fasetě Autor jsou pouze personální autory
 * faseta Typ dokumentu je OR
