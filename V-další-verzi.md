@@ -11,7 +11,7 @@
 * úprava deduplikace - pro články, přidání deduplikačního klíče EAN pro zvukové dokumenty, přidání alternativního názvového klíče s a bez podnázvu
 
 * zrušena možnost přihlašování se přes univerzity
-* ve fasetě Autor jsou pouze personální autory
+* ve fasetě Autor jsou pouze personální autoři
 * faseta Typ dokumentu je OR
 * rozdělení typu dokumentu E-zdroje na Počítačové nosiče a online
 * Zkuste získat -> Neznámá dostupnost
