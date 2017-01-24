@@ -1,7 +1,7 @@
 * do patičky přidán odkaz na projekt.knihovny.cz
 * operátor NOT se nezobrazuje, pokud je pouze jedna vyhledávací skupina
 * přidány patenty
-* vy výsledcích vyhledávání se před úryvkem zobrazuje "Nalezeno v plném textu:" a "Nalezeno v obsahu:"
+* ve výsledcích vyhledávání se před úryvkem zobrazuje "Nalezeno v plném textu:" a "Nalezeno v obsahu:"
 * zvýraznění online ve fasetě Typ výpůjčky 
 * odstranění záložky Koupit
 * odstranění interpunkce ve fasetě Autor, která způsobovala duplicity
