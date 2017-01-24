@@ -7,6 +7,7 @@
 * odstranění interpunkce ve fasetě Autor, která způsobovala duplicity
 * patička - přidáno "Pro média" a "Propagační materiály" s vyhledávacím oknem
 
+* relevance - upřednostnění přesné shody a kombinace autor+název
 * úprava deduplikace - pro články, přidání deduplikačního klíče EAN pro zvukové dokumenty, přidání alternativního názvového klíče s a bez podnázvu
 
 * zrušena možnost přihlašování se přes univerzity
