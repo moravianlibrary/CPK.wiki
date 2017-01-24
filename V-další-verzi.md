@@ -1,4 +1,3 @@
-* odebrání řazení podle autora z Oblíbených
 * do patičky přidán odkaz na projekt.knihovny.cz
 * operátor NOT se nezobrazuje, pokud je pouze jedna vyhledávací skupina
 * přidány patenty
