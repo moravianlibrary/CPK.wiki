@@ -5,6 +5,7 @@
 * zvýraznění online ve fasetě Typ výpůjčky 
 * odstranění záložky Koupit
 * odstranění interpunkce ve fasetě Autor, která způsobovala duplicity
+* patička - přidáno "Pro média" a "Propagační materiály" s vyhledávacím oknem
 
 podle požadavků Expertního týmu:
 * zrušena možnost přihlašování se přes univerzity
