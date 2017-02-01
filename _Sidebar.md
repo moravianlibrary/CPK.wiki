@@ -21,4 +21,4 @@
 * [Pokuty a poplatky](Pokuty a poplatky)
 * [Platnost adresy v systému Aleph](Platnost adresy v systému Aleph)
 
-#### [6. Adresář knihoven](6. Adresář knihoven)
+#### [5. Adresář knihoven](5. Adresář knihoven)
