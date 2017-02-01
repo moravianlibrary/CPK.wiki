@@ -1,8 +1,9 @@
-##### [Hlavní strana](Home)    
-##### [0. Přípravné kroky](0. Přípravné kroky)    
+#### [Hlavní strana](Home)    
+#### [0. Přípravné kroky](0. Přípravné kroky)    
 #### [1. Zapojit se do eduID.cz](1. Zapojit se do eduID.cz)
 * [Registrace, předregistrace a vzdálená registrace](Registrace, předregistrace a vzdálená registrace čtenářů na portálu Knihovny.cz)
-##### [2. Zpřístupnit fond pro sklízení - OAI-PMH](2. Zpřístupnit fond pro sklízení - OAI-PMH)    
+
+#### [2. Zpřístupnit fond pro sklízení - OAI-PMH](2. Zpřístupnit fond pro sklízení - OAI-PMH)    
 * [Pole 996](Pole 996)
 * [Jak probíhá sklizeň](Jak probíhá sklizeň)
 * [Podoba záznamu](Podoba záznamu)
