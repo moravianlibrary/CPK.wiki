@@ -28,5 +28,18 @@ K sestavení Vašich vysvětlivek k informacím v seznamu jednotek a k tlačítk
 </ul>
 <p>V&iacute;ce informac&iacute; o tom, jak Moravsk&aacute; zemsk&aacute; knihovna funguje naleznete v často kladen&yacute;ch ot&aacute;zk&aacute;ch nebo na str&aacute;nce&nbsp;<a href="http://www.mzk.cz/sluzby/pujcovani" target="_blank" rel="noopener noreferrer">http://www.mzk.cz/sluzby/pujcovani</a>.</p>
 ***
-
+<p>Ve&nbsp;<strong style="color: #e5004b;">Studijn&iacute; a vědeck&eacute; knihovně v Hradci Kr&aacute;lov&eacute;</strong>&nbsp;si můžete přes tlač&iacute;tko&nbsp;<span style="color: #e5004b;">"Chci vypůjčit"</span>&nbsp;<strong>zarezevovat vypůjčen&eacute;</strong>&nbsp;knihy a&nbsp;<strong>objednat dostupn&eacute;</strong>&nbsp;knihy s těmito stavy:</p>
+<ul>
+<li><strong>Absenčně - 1 měs&iacute;c</strong>&nbsp;- kniha se d&aacute; půjčit domů, je uložena ve skladu v budově knihovny nebo v extern&iacute;m skladu, v&yacute;půjčn&iacute; lhůta je 1 měs&iacute;c.</li>
+<li><strong>Voln&yacute; v&yacute;běr</strong>&nbsp;- knihu lze prostřednictv&iacute;m on-line katalogu&nbsp;<strong>objednat pouze v př&iacute;padě, že jsou v&scaron;echny jej&iacute; exempl&aacute;ře půjčen&eacute;</strong>. V opačn&eacute;m př&iacute;padě skonč&iacute; objedn&aacute;vka chybou.</li>
+<li><strong>Prezenčně</strong>&nbsp;- kniha je um&iacute;stěna ve skladu,&nbsp;<strong>při objedn&aacute;n&iacute;&nbsp;bude dod&aacute;na do studovny v 5. NP</strong>&nbsp;k prezenčn&iacute;mu studiu.</li>
+<li><strong>Prezenčně - periodika</strong>&nbsp;- sv&aacute;zan&eacute; ročn&iacute;ky novin a časopisů uložen&eacute; ve skladu, svazky budou&nbsp;<strong>při objedn&aacute;n&iacute; dod&aacute;ny do studovny periodik ve 4. NP</strong>.</li>
+<li><strong>Komplet</strong>&nbsp;- jde o soubor obsahuj&iacute;c&iacute; v&iacute;ce č&aacute;st&iacute; (např. učebnice + pracovn&iacute; se&scaron;it + slovn&iacute;k). Jednotliv&eacute; č&aacute;sti nelze objednat samostatně, pouze soubor jako celek.</li>
+</ul>
+<p><strong>Objednat či zarezevovat nelze</strong>&nbsp;takto označen&eacute; publikace:</p>
+<ul>
+<li><strong>Studovna</strong>&nbsp;- kniha je um&iacute;stěna ve studovně v 5. NP.</li>
+<li><strong>Voln&yacute; v&yacute;běr</strong>&nbsp;- když nejsou půjčeny v&scaron;echny exempl&aacute;ře</li>
+</ul>
+***
 
