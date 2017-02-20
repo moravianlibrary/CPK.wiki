@@ -41,3 +41,5 @@
 <p>Vyplňujete-li tento formul&aacute;ř pro&nbsp;<strong>volnou publikaci, kterou si chcete nechat don&eacute;st ze skladu nebo odložit na pobočce</strong>, provede se&nbsp;<strong>objedn&aacute;vka</strong>&nbsp;dan&eacute; publikace.<br />Dokumenty V&aacute;m&nbsp;<strong>načteme jako v&yacute;půjčku a po&scaron;leme potvrzuj&iacute;c&iacute; e-mail</strong>.<br />Od t&eacute; doby m&aacute;te&nbsp;<strong>3 pracovn&iacute; dny na jejich vyzvednut&iacute;</strong>.</p>
 ***
 <p>Pokud si objedn&aacute;v&aacute;te<strong>&nbsp;dostupnou jednotku v oddělen&iacute; &Uacute;MV sklad</strong>, publikace pro V&aacute;s bude přichyst&aacute;na&nbsp;<strong>n&aacute;sleduj&iacute;c&iacute; v&yacute;půjčn&iacute; den</strong>.</p>
+***
+[Zpět na **Nápověda pro Vaše čtenáře**](6. Nápověda pro Vaše čtenáře)
