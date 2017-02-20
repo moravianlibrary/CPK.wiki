@@ -22,3 +22,7 @@
 * [Platnost adresy v systému Aleph](Platnost adresy v systému Aleph)
 
 #### [5. Adresář knihoven](5. Adresář knihoven)
+
+#### [6. Nápověda pro Vaše čtenáře](6. Nápověda pro Vaše čtenáře)
+*[Nápověda pro seznam jednotek](Nápověda pro seznam jednotek)
+*[Nápověda pro formulář požadavku](Nápověda pro formulář požadavku)
