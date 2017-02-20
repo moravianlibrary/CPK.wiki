@@ -7,9 +7,9 @@ Na konci je pak vždy připojen dodatek:
 
 *Poznámka: V některých knihovnách existují různé čtenářské kategorie, které mohou mít rozdílné výpůjční možnosti.*
 
-Ta
+Tím má být zabráněno nedorozuměním v situacích, kdy existují skupiny s různými výpůjčními podmínkami (student x vyučující, čtenář x zaměstnanec, apod.).
 
-K sestavení Vašich vysvětlivek k informacím v seznamu jednotek a k tlačítku "Chci vypůjčit" Vám mohou pomoci následující příklady:
+### K sestavení Vašich vysvětlivek k informacím v seznamu jednotek a k tlačítku "Chci vypůjčit" Vám mohou pomoci následující příklady:
 
 ***
 
