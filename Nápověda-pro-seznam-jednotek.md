@@ -64,6 +64,13 @@ Tím má být zabráněno nedorozuměním v situacích, kdy existují skupiny s 
 <p><strong>Rezervace je placen&aacute;.</strong></p>
 <p><strong>Absenčně</strong>&nbsp;- lze vypůjčit mimo knihovnu obvykle na 4 t&yacute;dny.<br /><strong>Prezenčně</strong>&nbsp;- lze vypůjčit pouze ke studiu v prostor&aacute;ch knihovny.</p>
 ***
+<p>V&nbsp;<strong style="color: #e5004b;">Městsk&eacute; knihovně T&aacute;bor</strong>&nbsp;si můžete přes tlač&iacute;tko&nbsp;<span style="color: #e5004b;">"Chci vypůjčit"</span>:</p>
+<ul>
+<li><strong>Rezervovat</strong>&nbsp;dokumenty označen&eacute; jako&nbsp;<strong>"Vypůjčen&eacute;"</strong>.</li>
+<li><strong>Objednat</strong>&nbsp;dokumenty z cel&eacute; knihovny (kromě poboček) označen&eacute; jako&nbsp;<strong>"Dostupn&eacute;"</strong>&nbsp;k vyzvednut&iacute; v&nbsp;<strong>Knihovně pro dospěl&eacute;</strong>.</li>
+</ul>
+<p>O tom, že je kniha připravena k vyzvednut&iacute;, dostane čten&aacute;ř potvrzuj&iacute;c&iacute; zpr&aacute;vu.<br /><strong>Objedn&aacute;vka je k dispozici dva provozn&iacute; dny.</strong><br /><strong>Rezervace je k dispozici 7 provozn&iacute;ch dnů.</strong></p>
+***
 <p>V&nbsp;<strong style="color: #e5004b;">Městsk&eacute; knihovně Česk&aacute; Třebov&aacute;</strong>&nbsp;si můžete&nbsp;<strong>objedn&aacute;vat a rezervovat</strong>&nbsp;pouze ty exempl&aacute;ře, u nichž V&aacute;m syst&eacute;m nab&iacute;z&iacute; možnost zad&aacute;n&iacute; požadavku (tlač&iacute;tko&nbsp;<span style="color: #e5004b;">"Chci vypůjčit"</span>) a jsou označeny stavem:</p>
 <ul>
 <li><strong>Absenčn&iacute;</strong>&nbsp;- můžete vypůjčit domů na 30 dn&iacute; a př&iacute;padně i 2x prodloužit</li>
