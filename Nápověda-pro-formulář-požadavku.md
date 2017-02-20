@@ -1,4 +1,5 @@
 ### K sestavení Vašich vysvětlivek k formuláři pro rezervace a objednávky Vám mohou pomoci následující příklady:
+Jedná se o nápovědy k formuláři pro knihovny různých typů a velikostí.
 ***
 <p>Pokud vyplňujete tento formul&aacute;ř pro&nbsp;<strong>publikaci, kter&aacute; je pr&aacute;vě vypůjčen&aacute;</strong>&nbsp;jin&yacute;m čten&aacute;řem, provede se&nbsp;<strong>rezervace</strong>&nbsp;dan&eacute; publikace. Publikaci si budete moci vypůjčit, jakmile ji vr&aacute;t&iacute; čten&aacute;ři před V&aacute;mi (jejich počet vid&iacute;te v poli "Va&scaron;e pořad&iacute; ve frontě").</p>
 <p>Vyplňujete-li tento formul&aacute;ř pro&nbsp;<strong>volnou publikaci, kterou si chcete nechat don&eacute;st ze skladu nebo odložit na pobočce</strong>, provede se&nbsp;<strong>objedn&aacute;vka</strong>&nbsp;dan&eacute; publikace.</p>
