@@ -42,4 +42,27 @@ K sestavení Vašich vysvětlivek k informacím v seznamu jednotek a k tlačítk
 <li><strong>Voln&yacute; v&yacute;běr</strong>&nbsp;- když nejsou půjčeny v&scaron;echny exempl&aacute;ře</li>
 </ul>
 ***
+<p>V&nbsp;<strong style="color: #e5004b;">Krajsk&eacute; vědeck&eacute; knihovně v Liberci</strong>&nbsp;je možno přes tlač&iacute;tko&nbsp;<span style="color: #e5004b;">"Chci vypůjčit"</span>:</p>
+<ul>
+<li><strong>Vyž&aacute;dat (objednat)</strong>&nbsp;pouze ty dokumenty, kter&eacute; jsou um&iacute;steny&nbsp;<strong>ve skladu</strong>.</li>
+<li><strong>Rezervovat</strong>&nbsp;pouze ty dokumenty, kter&eacute; nemaj&iacute; moment&aacute;lně voln&yacute; exempl&aacute;ř, to znamen&aacute;, že&nbsp;<strong>jsou v&scaron;echny vypůjčen&eacute;</strong>. Za rezervaci se plat&iacute;&nbsp;<strong>poplatek 7 Kč.</strong></li>
+</ul>
+<p>Př&iacute;mo v knihovně lze vypůjčit rezervovan&eacute; a vyž&aacute;dan&eacute; dokumenty a d&aacute;le dokumenty se statusem absenčně a prezenčně:</p>
+<ul>
+<li><strong>Absenčně</strong>&nbsp;- lze vypůjčit mimo knihovnu obvykle na 31 dn&iacute;.</li>
+<li><strong>Prezenčně</strong>&nbsp;- lze vypůjčit pouze ke studiu v prostor&aacute;ch knihovny.</li>
+<li><strong>Ve zpracov&aacute;n&iacute;</strong>&nbsp;- dokument se připravuje k vypůjčov&aacute;n&iacute;.</li>
+</ul>
+***
+<p><strong style="color: #e5004b;">Knihovna &Uacute;stavu mezin&aacute;rodn&iacute;ch vztahů</strong>&nbsp;umožňuje&nbsp;<strong>objedn&aacute;v&aacute;n&iacute; a rezervaci</strong>&nbsp;pouze těch exempl&aacute;řů, u nichž V&aacute;m syst&eacute;m nab&iacute;z&iacute; možnost zad&aacute;n&iacute; požadavku (tlač&iacute;tko&nbsp;<span style="color: #e5004b;">"Chci vypůjčit"</span>):</p>
+<ul>
+<li><strong>Dostupn&eacute;</strong>&nbsp;jednotky v oddělen&iacute;&nbsp;<strong>&Uacute;MV sklad</strong>&nbsp;- jedn&aacute; se prev&aacute;žně o&nbsp;<strong>drobn&eacute; tisky (k půjčen&iacute; na 14 dn&iacute; oproti vratn&eacute; kauci)</strong>&nbsp;a&nbsp;<strong>časopisy (pouze prezenčně)</strong>. Tlač&iacute;tkem "Chci vypůjčit provedete&nbsp;<strong>objedn&aacute;vku</strong>&nbsp;- publikace pro V&aacute;s bude&nbsp;<strong>přichyst&aacute;na n&aacute;sleduj&iacute;c&iacute; v&yacute;půjčn&iacute; den</strong>.</li>
+<li><strong>Vypůjčen&eacute;</strong>&nbsp;- publikaci m&aacute; pr&aacute;vě půjčenou jin&yacute; čten&aacute;ř. Tlač&iacute;tkem "Chci vypůjčit" provedete&nbsp;<strong>rezervaci</strong>.</li>
+</ul>
+<p>Knihy si lze půjčovat n&aacute;sleduj&iacute;c&iacute;mi způsoby:</p>
+<ul>
+<li><strong>Absenčně</strong>&nbsp;- knihy lze půjčit domů&nbsp;<strong>na 14 dni oproti vratn&eacute; kauci.</strong></li>
+<li><strong>Prezenčně</strong>&nbsp;- publikace jsou&nbsp;<strong>v př&iacute;ručn&iacute;ch reg&aacute;lech ve studovně</strong>&nbsp;a jsou dostupn&eacute; pouze prezenčně.</li>
+</ul>
+***
 
