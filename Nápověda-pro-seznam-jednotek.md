@@ -64,6 +64,16 @@ Tím má být zabráněno nedorozuměním v situacích, kdy existují skupiny s 
 <p><strong>Rezervace je placen&aacute;.</strong></p>
 <p><strong>Absenčně</strong>&nbsp;- lze vypůjčit mimo knihovnu obvykle na 4 t&yacute;dny.<br /><strong>Prezenčně</strong>&nbsp;- lze vypůjčit pouze ke studiu v prostor&aacute;ch knihovny.</p>
 ***
+<p>V&nbsp;<strong style="color: #e5004b;">Městsk&eacute; knihovně Česk&aacute; Třebov&aacute;</strong>&nbsp;si můžete&nbsp;<strong>objedn&aacute;vat a rezervovat</strong>&nbsp;pouze ty exempl&aacute;ře, u nichž V&aacute;m syst&eacute;m nab&iacute;z&iacute; možnost zad&aacute;n&iacute; požadavku (tlač&iacute;tko&nbsp;<span style="color: #e5004b;">"Chci vypůjčit"</span>) a jsou označeny stavem:</p>
+<ul>
+<li><strong>Absenčn&iacute;</strong>&nbsp;- můžete vypůjčit domů na 30 dn&iacute; a př&iacute;padně i 2x prodloužit</li>
+<li><strong>Prezenčn&iacute;</strong>&nbsp;- ke studiu v prostor&aacute;ch knihovny</li>
+<li><strong>Připravujeme</strong>&nbsp;- dokument se připravuje k půjčov&aacute;n&iacute;</li>
+<li><strong>Na cestě</strong>&nbsp;- dokument je na cestě mezi oddělen&iacute;mi</li>
+</ul>
+<p>Exempl&aacute;ře označen&eacute; um&iacute;stěn&iacute;m&nbsp;<strong>SPBE</strong>&nbsp;jsou v extern&iacute;m skladu a připrav&iacute;me je k vyzvednut&iacute;&nbsp;<strong>do 2 pracovn&iacute;ch dnů</strong>.</p>
+<p>Pokud m&aacute;te dal&scaron;&iacute; ot&aacute;zky k fungov&aacute;n&iacute; Městsk&eacute; knihovny Česk&aacute; Třebov&aacute;, prostudujte webov&eacute; str&aacute;nky:&nbsp;<a href="http://knihovna.ceska-trebova.cz" target="_blank" rel="noopener noreferrer">http://knihovna.ceska-trebova.cz</a>&nbsp;nebo n&aacute;s kontaktujte.</p>
+***
 <p><strong style="color: #e5004b;">Knihovna &Uacute;stavu mezin&aacute;rodn&iacute;ch vztahů</strong>&nbsp;umožňuje&nbsp;<strong>objedn&aacute;v&aacute;n&iacute; a rezervaci</strong>&nbsp;pouze těch exempl&aacute;řů, u nichž V&aacute;m syst&eacute;m nab&iacute;z&iacute; možnost zad&aacute;n&iacute; požadavku (tlač&iacute;tko&nbsp;<span style="color: #e5004b;">"Chci vypůjčit"</span>):</p>
 <ul>
 <li><strong>Dostupn&eacute;</strong>&nbsp;jednotky v oddělen&iacute;&nbsp;<strong>&Uacute;MV sklad</strong>&nbsp;- jedn&aacute; se prev&aacute;žně o&nbsp;<strong>drobn&eacute; tisky (k půjčen&iacute; na 14 dn&iacute; oproti vratn&eacute; kauci)</strong>&nbsp;a&nbsp;<strong>časopisy (pouze prezenčně)</strong>. Tlač&iacute;tkem "Chci vypůjčit provedete&nbsp;<strong>objedn&aacute;vku</strong>&nbsp;- publikace pro V&aacute;s bude&nbsp;<strong>přichyst&aacute;na n&aacute;sleduj&iacute;c&iacute; v&yacute;půjčn&iacute; den</strong>.</li>
