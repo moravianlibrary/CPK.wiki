@@ -54,6 +54,16 @@ Tím má být zabráněno nedorozuměním v situacích, kdy existují skupiny s 
 <li><strong>Ve zpracov&aacute;n&iacute;</strong>&nbsp;- dokument se připravuje k vypůjčov&aacute;n&iacute;.</li>
 </ul>
 ***
+<p>V&nbsp;<strong style="color: #e5004b;">Městsk&eacute; knihovně v Praze</strong>&nbsp;je možno přes tlač&iacute;tko&nbsp;<span style="color: #e5004b;">"Chci vypůjčit"</span>&nbsp;<strong>rezervovat absenčn&iacute; tituly</strong>&nbsp;ve stavu:</p>
+<ul>
+<li><strong>Dostupn&eacute;</strong>&nbsp;- ve skladu nebo ve voln&eacute;m v&yacute;běru</li>
+<li><strong>Vypůjčen&eacute;</strong></li>
+<li><strong>V oběhu</strong>&nbsp;- titul nen&iacute; dostupn&yacute; ve voln&eacute;m v&yacute;běru</li>
+<li><strong>Rezervovan&eacute;</strong>&nbsp;- titul již někdo rezervoval</li>
+</ul>
+<p><strong>Rezervace je placen&aacute;.</strong></p>
+<p><strong>Absenčně</strong>&nbsp;- lze vypůjčit mimo knihovnu obvykle na 4 t&yacute;dny.<br /><strong>Prezenčně</strong>&nbsp;- lze vypůjčit pouze ke studiu v prostor&aacute;ch knihovny.</p>
+***
 <p><strong style="color: #e5004b;">Knihovna &Uacute;stavu mezin&aacute;rodn&iacute;ch vztahů</strong>&nbsp;umožňuje&nbsp;<strong>objedn&aacute;v&aacute;n&iacute; a rezervaci</strong>&nbsp;pouze těch exempl&aacute;řů, u nichž V&aacute;m syst&eacute;m nab&iacute;z&iacute; možnost zad&aacute;n&iacute; požadavku (tlač&iacute;tko&nbsp;<span style="color: #e5004b;">"Chci vypůjčit"</span>):</p>
 <ul>
 <li><strong>Dostupn&eacute;</strong>&nbsp;jednotky v oddělen&iacute;&nbsp;<strong>&Uacute;MV sklad</strong>&nbsp;- jedn&aacute; se prev&aacute;žně o&nbsp;<strong>drobn&eacute; tisky (k půjčen&iacute; na 14 dn&iacute; oproti vratn&eacute; kauci)</strong>&nbsp;a&nbsp;<strong>časopisy (pouze prezenčně)</strong>. Tlač&iacute;tkem "Chci vypůjčit provedete&nbsp;<strong>objedn&aacute;vku</strong>&nbsp;- publikace pro V&aacute;s bude&nbsp;<strong>přichyst&aacute;na n&aacute;sleduj&iacute;c&iacute; v&yacute;půjčn&iacute; den</strong>.</li>
