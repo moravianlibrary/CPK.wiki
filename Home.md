@@ -14,8 +14,8 @@ Ale jak toho dosáhnout? Postup lze shrnout do následujících kroků:
 
 * [1. Přípravné kroky](1.-Přípravné-kroky)
 * [2. Zapojit se do eduID.cz](2.-Zapojit-se-do-eduID.cz)
-* [3. Zpřístupnit fond pro sklízení - OAI-PMH](3.-Zpřístupnit-fond pro sklízení---OAI-PMH)
-* [4. Zpřístupnit služby - NCIP](4.-Zpřístupnit služby---NCIP)  
+* [3. Zpřístupnit fond pro sklízení - OAI-PMH](3.-Zpřístupnit-fond-pro-sklízení---OAI-PMH)
+* [4. Zpřístupnit služby - NCIP](4.-Zpřístupnit-služby---NCIP)  
 * [5. Vytvořit testovací uživatele](5.-Vytvořit-testovací-uživatele)
 * [6. Adresář knihoven](6.-Adresář-knihoven)
 * [7. Nápověda pro Vaše čtenáře](7.-Nápověda-pro-Vaše-čtenáře)
