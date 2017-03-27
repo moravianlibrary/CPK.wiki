@@ -14,4 +14,4 @@ Proto je nutné, aby Váš systém **aktualizoval časovou známku (datestamp) z
 *Jedná se však o informace, u kterých je taková frekvence aktualizací dostačující. Údaje o půjčování, rezervacích atd. jsou do portálu načítány přes NCIP v okamžiku, kdy si je uživatel nechá zobrazit.*
 &nbsp;  
 
-[Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](3.-Zpřístupnit-fond pro sklízení---OAI-PMH)   
+[Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](3.-Zpřístupnit-fond-pro-sklízení---OAI-PMH)   
