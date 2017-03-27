@@ -12,13 +12,13 @@ Jak by měl vypadat výsledek úspěšného zapojení Vaší knihovny do portál
 
 Ale jak toho dosáhnout? Postup lze shrnout do následujících kroků:
 
-* [1. Přípravné kroky](1.-Přípravné-kroky)
-* [2. Zapojit se do eduID.cz](2.-Zapojit-se-do-eduID.cz)
-* [3. Zpřístupnit fond pro sklízení - OAI-PMH](3.-Zpřístupnit-fond-pro-sklízení---OAI-PMH)
-* [4. Zpřístupnit služby - NCIP](4.-Zpřístupnit-služby---NCIP)  
-* [5. Vytvořit testovací uživatele](5.-Vytvořit-testovací-uživatele)
-* [6. Adresář knihoven](6.-Adresář-knihoven)
-* [7. Nápověda pro Vaše čtenáře](7.-Nápověda-pro-Vaše-čtenáře)
+1. [Přípravné kroky](1.-Přípravné-kroky)
+2. [Zapojit se do eduID.cz](2.-Zapojit-se-do-eduID.cz)
+3. [Zpřístupnit fond pro sklízení - OAI-PMH](3.-Zpřístupnit-fond-pro-sklízení---OAI-PMH)
+4. [Zpřístupnit služby - NCIP](4.-Zpřístupnit-služby---NCIP)  
+5. [Vytvořit testovací uživatele](5.-Vytvořit-testovací-uživatele)
+6. [Adresář knihoven](6.-Adresář-knihoven)
+7. [Nápověda pro Vaše čtenáře](7.-Nápověda-pro-Vaše-čtenáře)
 
 | **Je nutné, abychom byli informováni o aktuálním nastavení Vašeho systému.**<br><br>Ohlašujte nám, prosím, jakékoliv relevantní změny a opravy na Vaší straně, ať už se jedná o OAI provider, NCIP responder či cokoliv dalšího, co je zmíněno v tomto návodu. |
 | :-----: |
