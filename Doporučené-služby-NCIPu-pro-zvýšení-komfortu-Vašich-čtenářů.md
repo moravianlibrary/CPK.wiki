@@ -20,4 +20,4 @@ Služby pracují s informacemi v prvcích, které jsou buďto povinné, nebo jso
 * a jeho [XSD schéma](http://www.niso.org/schemas/ncip/v2_02/ncip_v2_02.xsd)
 
 
-[Zpět na **Zpřístupnit služby - NCIP**](4.-Zpřístupnit služby---NCIP)
+[Zpět na **Zpřístupnit služby - NCIP**](4.-Zpřístupnit-služby---NCIP)
