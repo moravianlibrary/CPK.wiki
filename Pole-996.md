@@ -46,4 +46,4 @@ Pokud ve svém systému vedete i očekávaná, dosud nedodaná čísla periodik,
 | **`j`** | **kód administrativní báze** | | Pro Aleph. |  
 
 
-[Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](3.-Zpřístupnit-fond pro sklízení---OAI-PMH)  
+[Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](3.-Zpřístupnit-fond-pro-sklízení---OAI-PMH)  
