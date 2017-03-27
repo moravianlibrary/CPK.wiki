@@ -5,4 +5,4 @@ Takové datum však není portálem přijímáno jako validní.
 | :----: |  
 
 
-[Zpět na **Vytvořit testovací uživatele**](4. Vytvořit testovací uživatele)
+[Zpět na **Vytvořit testovací uživatele**](5.-Vytvořit-testovací-uživatele)

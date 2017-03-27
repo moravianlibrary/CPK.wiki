@@ -12,7 +12,7 @@ Jak by měl vypadat výsledek úspěšného zapojení Vaší knihovny do portál
 
 Ale jak toho dosáhnout? Postup lze shrnout do následujících kroků:
 
-* [1. Přípravné kroky](1.-Přípravné-kroky)
+* [1. Přípravné kroky](1.-Přípravné kroky)
 * [2. Zapojit se do eduID.cz](2.-Zapojit-se-do-eduID.cz)
 * [3. Zpřístupnit fond pro sklízení - OAI-PMH](3.-Zpřístupnit-fond pro sklízení---OAI-PMH)
 * [4. Zpřístupnit služby - NCIP](4.-Zpřístupnit služby---NCIP)  
@@ -27,3 +27,4 @@ Komunikace je důležitá. **Nerozpakujte se nás ptát, kdykoliv si během proc
 
 | Vidíte v tomto návodu nějakou chybu, překlep, neplatný odkaz apod.? Ohlašte nám to [založením issue](../issues/). Děkujeme.  |
 | :-----: |
+

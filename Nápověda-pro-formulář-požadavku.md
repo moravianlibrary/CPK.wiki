@@ -43,4 +43,4 @@ Jedná se o nápovědy k formuláři pro knihovny různých typů a velikostí.
 ***
 <p>Pokud si objedn&aacute;v&aacute;te<strong>&nbsp;dostupnou jednotku v oddělen&iacute; &Uacute;MV sklad</strong>, publikace pro V&aacute;s bude přichyst&aacute;na&nbsp;<strong>n&aacute;sleduj&iacute;c&iacute; v&yacute;půjčn&iacute; den</strong>.</p>
 ***
-[Zpět na **Nápověda pro Vaše čtenáře**](6. Nápověda pro Vaše čtenáře)
+[Zpět na **Nápověda pro Vaše čtenáře**](7.-Nápověda-pro-Vaše-čtenáře)

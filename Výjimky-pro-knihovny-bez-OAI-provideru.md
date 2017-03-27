@@ -6,4 +6,4 @@ Podobně jako v u OAI-PMH sklizně by došlo nejprve k jednorázovému stažení
 
 Přesto však knihovnám doporučujeme, aby si pro svůj knihovní systém nechaly zprovoznit OAI provider. Na Ministerstvu kultury si lze zažádat o příspěvek na pokrytí finančních nákladů.  
 
-[Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](2. Zpřístupnit fond pro sklízení - OAI-PMH)  
+[Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](3.-Zpřístupnit-fond pro sklízení---OAI-PMH)  

@@ -31,4 +31,4 @@ K případům, kdy se takové záznamy propíšou, může dojít např. u starý
 * Další překážka může nastat tehdy, provedete-li **změnu mapování** záznamů vzhledem k OAI-PMH. Pokud se ve změněné podobě sklízejí pouze nově přibývající záznamy, je nutné provést **přepublikování všech záznamů** (může nastat v Alephu).
 &nbsp;  
 
-[Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](2. Zpřístupnit fond pro sklízení - OAI-PMH)  
+[Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](3.-Zpřístupnit-fond pro sklízení---OAI-PMH)  

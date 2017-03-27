@@ -25,4 +25,4 @@ Pro účely CPK není nutné definovat set alternativně i v Dublin Core. Pokud 
 **Nastavení logické báze, výběr toho co bude v daném setu - `alephe/tab/tab_base.lng`**
 MZK01OAI_CPK        MZK OAI vufind       MZK01             MZK01 N alldocuments not (wst=suppressed or wft=AZ)
 
-[Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](2. Zpřístupnit fond pro sklízení - OAI-PMH)  
+[Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](3.-Zpřístupnit-fond pro sklízení---OAI-PMH)  

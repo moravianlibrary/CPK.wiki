@@ -92,5 +92,5 @@ Tím má být zabráněno nedorozuměním v situacích, kdy existují skupiny s 
 <li><strong>Prezenčně</strong>&nbsp;- publikace jsou&nbsp;<strong>v př&iacute;ručn&iacute;ch reg&aacute;lech ve studovně</strong>&nbsp;a jsou dostupn&eacute; pouze prezenčně.</li>
 </ul>
 ***
-[Zpět na **Nápověda pro Vaše čtenáře**](6. Nápověda pro Vaše čtenáře)
+[Zpět na **Nápověda pro Vaše čtenáře**](7.-Nápověda-pro-Vaše-čtenáře)
 
