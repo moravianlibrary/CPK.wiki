@@ -9,4 +9,4 @@ Existují dvě **možnosti zápisu** těchto nepovolených znaků:
 2. **`<![CDATA[`**`Toto jsou nepovolené znaky: < > & " '`**`]]>`**  
 &nbsp;  
 
-[Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](3.-Zpřístupnit-fond pro sklízení---OAI-PMH)  
+[Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](3.-Zpřístupnit-fond-pro-sklízení---OAI-PMH)  
