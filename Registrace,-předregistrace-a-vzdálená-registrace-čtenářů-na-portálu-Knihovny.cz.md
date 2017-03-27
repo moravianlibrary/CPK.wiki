@@ -11,4 +11,4 @@ Rozdíl mezi registrací a předregistrací spočívá v tom, že **registrací 
 Pokud Vaše knihovna umožňuje online prodloužení registrace, může být tento úkon podporován i na portálu.  
 
 
-[Zpět na **Zapojit se do eduID.cz**](5. Zapojit se do eduID.cz)
+[Zpět na **Zapojit se do eduID.cz**](2.-Zapojit-se-do-eduID.cz)
