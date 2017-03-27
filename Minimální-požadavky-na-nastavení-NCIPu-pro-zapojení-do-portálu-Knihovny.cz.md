@@ -28,4 +28,4 @@ Související odkazy:
 * [Dokumentace NCIP](http://www.niso.org/workrooms/ncip) a jeho [XSD schéma](http://www.niso.org/schemas/ncip/v2_02/ncip_v2_02.xsd)
 
 
-[Zpět na **Zpřístupnit služby - NCIP**](4.-Zpřístupnit služby---NCIP)
+[Zpět na **Zpřístupnit služby - NCIP**](4.-Zpřístupnit-služby---NCIP)
