@@ -15,4 +15,4 @@ Více podrobností se dozvíte [v pravidelně aktualizovaném dokumentu na Googl
 K testování **není nutné provádět placení skutečných částek**. Jde nám hlavně o přesměrování na platební bránu a zpět do portálu (např. pomocí timeoutu).
 
 
-[Zpět na **Zpřístupnit služby - NCIP**](4.-Zpřístupnit služby---NCIP)  
+[Zpět na **Zpřístupnit služby - NCIP**](4.-Zpřístupnit-služby---NCIP)  
