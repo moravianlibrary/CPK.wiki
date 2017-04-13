@@ -59,6 +59,6 @@ CPK   fix_doc_sort
 # z30-call-no-2-type                  x space      X
 # z30-item-sequence                   u space      X
 ```
-Příklad mapovacího skriptu najdete <a href="https://docs.google.com/document/d/11GffxjbDcoc1TmOny3BcNw_vHRGd8vy5YnVxktJ5Mqo/edit?usp=sharing" target="_blank">zde</a>. **Jedná se pouze o příklad, nastavení bude třeba přizpůsobit datům v Alephu Vaší knihovny".
+**Příklad mapovacího skriptu najdete <a href="https://docs.google.com/document/d/11GffxjbDcoc1TmOny3BcNw_vHRGd8vy5YnVxktJ5Mqo/edit?usp=sharing" target="_blank">zde</a>. Jedná se pouze o příklad, nastavení bude třeba přizpůsobit datům v Alephu Vaší knihovny".**
 
 [Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](3.-Zpřístupnit-fond-pro-sklízení---OAI-PMH)  
