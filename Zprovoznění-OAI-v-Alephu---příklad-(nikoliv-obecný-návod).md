@@ -31,9 +31,8 @@ MZK01OAI_CPK        MZK OAI vufind       MZK01             MZK01 N alldocuments 
 název setu	logická báze	tab_fix kód	formát
 MZK01-CPK	MZK01OAI_CPK	N CPK		OAI_MARC21_XML
 ```
-Formát OAI_MARC21_XML udělá mimo jiné to, že zruší všechna písmenková pole. Pokud je potřeba poslat nějaké písmenkové pole, je nutno jej přemapovat skriptem:
+Formát OAI_MARC21_XML udělá mimo jiné to, že zruší všechna písmenková pole. Pokud je potřeba poslat nějaké písmenkové pole, je nutno jej přemapovat skriptem `tab_fix`:
 ```
-tab_fix
 !!!!!-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!>
 CPK   expand_doc_bib_z30             TAG=996  ,CONF=expand_doc_bib_z30_cpk
 CPK   expand_doc_sysno
@@ -60,8 +59,6 @@ CPK   fix_doc_sort
 # z30-call-no-2-type                  x space      X
 # z30-item-sequence                   u space      X
 ```
-##Mapovací skript
-
-
+Příklad mapovacího skriptu najdete <a href="https://docs.google.com/document/d/11GffxjbDcoc1TmOny3BcNw_vHRGd8vy5YnVxktJ5Mqo/edit?usp=sharing" target="_blank">zde</a>. **Jedná se pouze o příklad, nastavení bude třeba přizpůsobit datům v Alephu Vaší knihovny".
 
 [Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](3.-Zpřístupnit-fond-pro-sklízení---OAI-PMH)  
