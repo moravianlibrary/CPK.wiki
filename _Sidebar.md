@@ -9,7 +9,7 @@
 * [Podoba záznamu](Podoba-záznamu)
 * [Nepovolené znaky v XML](Nepovolené-znaky-v-XML)
 * [Výjimky pro knihovny bez OAI provideru](Výjimky-pro-knihovny-bez-OAI-provideru)
-* [Obecný návod na zprovoznění OAI v Alephu](Obecný-návod-na-zprovoznění-OAI-v-Alephu)
+* [Zprovoznění-OAI-v-Alephu---příklad-(nikoliv-obecný-návod)](Zprovoznění-OAI-v-Alephu---příklad-(nikoliv-obecný-návod))
 
 
 #### [4. Zpřístupnit služby - NCIP](4.-Zpřístupnit-služby---NCIP)
