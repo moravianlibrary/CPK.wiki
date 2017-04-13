@@ -60,5 +60,8 @@ CPK   fix_doc_sort
 # z30-call-no-2-type                  x space      X
 # z30-item-sequence                   u space      X
 ```
+##Mapovací skript
+
+
 
 [Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](3.-Zpřístupnit-fond-pro-sklízení---OAI-PMH)  
