@@ -14,7 +14,7 @@ Naše deduplikační algoritmy totiž identifikují snáze kvalitní než nekval
 
 Zvláštní pozornost je třeba věnovat poli **008** (typ dokumentu) a v případě článků poli **773** (zdrojový dokument).
 
-Ze záznamu by mělo být patrné, zda byl vytvořen podle pravidel RDA nebo AACR2 (pozice 18 v návěští MARCu 21: `a` pro AACR2, `i `pro RDA).    
+Ze záznamu by mělo být patrné, zda byl vytvořen podle pravidel RDA nebo AACR2 (pozice 18 v návěští MARCu 21: `a` pro AACR2, `i` pro RDA; údaj v podpoli `$e` pole `040`).    
 
 Především je však nutné mít u všech záznamů, které mají své fyzické jednotky, **správně vyplněná podpole v poli 996**. Tomu pro jeho důležitost věnována samostatná [podkapitola](996).  
 
