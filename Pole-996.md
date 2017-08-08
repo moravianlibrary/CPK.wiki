@@ -35,17 +35,17 @@ Pokud ve svém systému vedete i očekávaná, dosud nedodaná čísla periodik,
 | **`r`** | **sbírka** | | Další úroveň členění, doplňující informace k určité skupině jednotek.<br>Používáte-li kód, dodejte převod na slovní název (ČJ i AJ).<br>Vychází z Alephu, nepovinný údaj. |
 | **`s`** | **status** | `A`<br>`P`<br>`D`<br>`N`<br>`AR ZP Z V PK RZ` | absenčně<br>prezenčně<br>omezená dostupnost<br>dočasně nedostupné<br>další hodnoty - zobrazí se jako nedostupné |
 | **`n`** | **počet výpůjček jednotky** | | Nepovinný statistický údaj (možno použít pro určení relevance při vyhledávání). |
-| **`p`** | **poznámka o xerokopii** | | Nepovinný údaj. |
 | **`a`** | **dostupnost v hodinách** | `24` | Doba přípravy objednané jednotky k vyzvednutí čtenářem (`0` = volný výběr, `99999` = nedostupné). |
 | **`e`** | **sigla** | | Sigla knihovny nebo pobočky, kde je uložena jednotka. |
-<!--
-| **`f`** | **identifikátor oddělení** | | Identifikátor části knihovny s vlastní adresou či otevírací dobou (ale bez vlastní sigly). |
-| **`g`** | **identifikátor oddělení** | | Další úroveň členění (vztahuje se k podpoli `$f`). |
--->
 | **`q`** | **nezobrazovat** | `0` | Jednotku nebudeme zobrazovat a indexovat (lze použít, pokud Vaše knihovna sdílí jeden set pro více účelů. |
 | **`w`** | **administrativní číslo zázn.** | | Pro Aleph `z30-doc-number`. Pro Kohu jednoznačný identifikátor jednotky (pro NCIP komunikaci).
 | **`u`** | **z30_item_sequence** | | Pro Aleph. |
 | **`j`** | **kód administrativní báze** | | Pro Aleph. |  
 
+<!--
+| **`f`** | **identifikátor oddělení** | | Identifikátor části knihovny s vlastní adresou či otevírací dobou (ale bez vlastní sigly). |
+| **`g`** | **identifikátor oddělení** | | Další úroveň členění (vztahuje se k podpoli `$f`). |
+| **`p`** | **poznámka o xerokopii** | | Nepovinný údaj. |
+-->
 
 [Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](3.-Zpřístupnit-fond-pro-sklízení---OAI-PMH)  
