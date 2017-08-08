@@ -38,8 +38,10 @@ Pokud ve svém systému vedete i očekávaná, dosud nedodaná čísla periodik,
 | **`p`** | **poznámka o xerokopii** | | Nepovinný údaj. |
 | **`a`** | **dostupnost v hodinách** | `24` | Doba přípravy objednané jednotky k vyzvednutí čtenářem (`0` = volný výběr, `99999` = nedostupné). |
 | **`e`** | **sigla** | | Sigla knihovny nebo pobočky, kde je uložena jednotka. |
+<!--
 | **`f`** | **identifikátor oddělení** | | Identifikátor části knihovny s vlastní adresou či otevírací dobou (ale bez vlastní sigly). |
 | **`g`** | **identifikátor oddělení** | | Další úroveň členění (vztahuje se k podpoli `$f`). |
+-->
 | **`q`** | **nezobrazovat** | `0` | Jednotku nebudeme zobrazovat a indexovat (lze použít, pokud Vaše knihovna sdílí jeden set pro více účelů. |
 | **`w`** | **administrativní číslo zázn.** | | Pro Aleph `z30-doc-number`. Pro Kohu jednoznačný identifikátor jednotky (pro NCIP komunikaci).
 | **`u`** | **z30_item_sequence** | | Pro Aleph. |
