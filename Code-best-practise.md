@@ -1,5 +1,5 @@
 # Obecné
-* Řádné odsazení. Nemíchat tabulátory a mezery. Správné odsazení jsou 4 mezery s vyjímkou šablon, kde se používají **2 mezery**.
+* Řádné odsazení. Nemíchat tabulátory a mezery. Správné odsazení jsou **4 mezery** s vyjímkou šablon, kde se používají **2 mezery**.
 * Správné pojmenování proměnných, tříd. Proměnné a členské atributy tříd vždy začínají vždy malým písmenem, třídy velkým.
 * Guard conditions - omezení zanoření. Místo:
 ```php
