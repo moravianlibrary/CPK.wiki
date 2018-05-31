@@ -1,7 +1,6 @@
 #### [Hlavní strana](Home)    
 #### [1. Přípravné kroky](1.-Přípravné-kroky)    
 #### [2. Zapojit se do eduID.cz](2.-Zapojit-se-do-eduID.cz)
-* [Registrace, předregistrace a vzdálená registrace](Registrace,-předregistrace-a-vzdálená-registrace-čtenářů-na-portálu-Knihovny.cz)
 
 #### [3. Zpřístupnit fond pro sklízení - OAI-PMH](3.-Zpřístupnit-fond-pro-sklízení---OAI-PMH)    
 * [Pole 996](Pole-996)
