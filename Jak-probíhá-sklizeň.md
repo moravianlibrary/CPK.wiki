@@ -3,7 +3,7 @@ Nejprve provádíme **počáteční sklizeň**, kdy sklízíme všechny bibliogr
 &nbsp;  
 Pro případ radikální změny ve Vašich záznamech musí být možné úplnou sklizeň zopakovat, ale k udržování informací o aktuálním stavu Vašeho fondu provádíme pouze systémově nepříliš náročnou dílčí každodenní sklizeň. 
 &nbsp;  
-Doporučujeme, abyste jednou za čas (jednou či dvakrát do roka) znovu vygenerovali celý OAI set a informovali nás o tom. 
+Doporučujeme, abyste jednou za čas (jednou či dvakrát do roka) znovu vygenerovali celý OAI set a informovali nás o tom. Záznamy sklidíme znovu a porovnáním s předchozím stavem se ujistíme, zda jsou sety skutečně správně aktualizovány.
 
 ### Každodenní sklizeň
 Každou noc probíhá selektivní **sklizeň záznamů, u kterých došlo v uplynulých 24 hodinách ke změně** (včetně sklizně nově vytvořených záznamů a odstranění smazaných záznamů). Údaje, které pak vidíte na našem portálu, by tedy neměly být starší než jeden den.  
