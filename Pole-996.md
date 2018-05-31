@@ -1,4 +1,4 @@
-**K záznamům je potřeba před předáním automatizovaně doplnit pole 996, které bude obsahovat kopii údajů o jednotkách (exemplářích)**.   
+**K záznamům je potřeba v OAI setu nebo exportu automatizovaně doplnit pole 996, které bude obsahovat kopii údajů o jednotkách (exemplářích)**.   
 
 Údaje v tomto poli budou sloužit k indexaci, vyhledávání a tvorbě faset. Informace o aktuálním statusu jednotek bude v portále přenášena přes NCIP/Aleph API.  
 &nbsp;  
