@@ -1,5 +1,5 @@
 ### Počáteční sklizeň
-Nejprve provádíme **počáteční sklizeň**, kdy sklízíme všechny bibliografické záznamy Vaší knihovny. To může trvat **několik hodin až několik dní**, ale třeba i týden. Záleží na **velikosti Vašeho fondu** a typu **knihovního systému**, který používáte.  
+Nejprve provádíme **počáteční sklizeň**, kdy sklízíme všechny bibliografické záznamy Vaší knihovny. To může trvat **několik hodin až několik dní**, ale třeba i týden. Záleží na **velikosti Vašeho fondu** a na možnostech **knihovního systému**, který používáte.  
 &nbsp;  
 Pro případ radikální změny ve Vašich záznamech musí být možné úplnou sklizeň zopakovat, ale k udržování informací o aktuálním stavu Vašeho fondu provádíme pouze systémově nepříliš náročnou dílčí každodenní sklizeň.  
 
