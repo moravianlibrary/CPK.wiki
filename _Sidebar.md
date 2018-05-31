@@ -13,10 +13,10 @@
 
 #### [4. Zpřístupnit služby - NCIP](4.-Zpřístupnit-služby---NCIP)
 * [Minimální požadavky](Minimální-požadavky-na-nastavení-NCIPu-pro-zapojení-do-portálu-Knihovny.cz)
+* [Pokuty a poplatky](Pokuty-a-poplatky)
 * [Zprostředkování plateb](Zprostředkování-plateb-na-portálu-Knihovny.cz)
 
 #### [5. Vytvořit testovací uživatele](5.-Vytvořit-testovací-uživatele)
-* [Pokuty a poplatky](Pokuty-a-poplatky)
 * [Platnost adresy v systému Aleph](Platnost-adresy-v-systému-Aleph)
 
 #### [6. Adresář knihoven](6.-Adresář-knihoven)
