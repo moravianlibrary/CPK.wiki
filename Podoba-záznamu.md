@@ -21,7 +21,8 @@ Především je však nutné mít u všech záznamů, které mají své fyzické
 
 | **Záznamy, které nelze dohledat a zobrazit ve Vašem OPACu, nemají být k dohledání a zobrazení ani na portálu Knihovny.cz.** |
 | :----: |
-K případům, kdy se takové záznamy propíšou, může dojít např. u starých vyřazených knih. Jedná se o záznamy **bez pole 996**, které nemají **žádné fyzické jednotky** a **neexistují ani v elektronické podobě** (pro kterou máme pole 856). **Nemůžete-li takové záznamy vyřadit z OAI setu, přiřaďte jim v podpoli 914$a hodnotu cpk0.**
+
+K případům, kdy se takové záznamy propíšou, může dojít např. u starých vyřazených knih. Jedná se o záznamy **bez pole `996`**, které nemají **žádné fyzické jednotky** a **neexistují ani v elektronické podobě** (pro kterou máme pole `856`).<br />**Nemůžete-li takové záznamy vyřadit z OAI setu, přiřaďte jim v podpoli `914$a` hodnotu `cpk0`.**
 
 | **Pokud používáte pro své záznamy jiné kódování než UTF-8, je nutné nám to sdělit.** |
 | :-----: |  
