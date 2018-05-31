@@ -4,7 +4,7 @@
 &nbsp;  
 * **Pole 996 je opakovatelné -  každá evidovaná jednotka má jedno pole 996.**
 * **Jednotlivá podpole pole 996 jsou neopakovatelná.**
-* **Všechna pole 996 musí obsahovat podpole.** Záznamy, které nemají v poli 996 žádná podpole, jsou chybné a brání správnému proběhnutí sklizně.<br>*(Tato situace může nastat u některých instalací systému Aleph a je třeba ji napravit.)*  
+* **Všechna pole 996 musí obsahovat podpole.** Záznamy, které nemají v poli 996 žádná podpole, jsou chybné a brání správnému proběhnutí sklizně.
 
 | **Pokud by se posílaly některé z údajů ve formě kódů, je nutné poslat k daným hodnotám i mapování na textové údaje** a při změnách je aktualizovat (nejlépe v české i v anglické verzi). |
 | :-----: |
