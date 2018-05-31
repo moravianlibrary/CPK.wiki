@@ -9,10 +9,10 @@ Navíc, portál Knihovny.cz funguje jinak - **Vaše záznamy uvidí návštěvn�
 Samozřejmě, že **kvalitní záznamy usnadní začlenění Vašeho fondu do portálu**.  
 Naše deduplikační algoritmy totiž identifikují snáze kvalitní než nekvalitní záznam. Pokud proběhne deduplikace v pořádku, čtenář uvidí, že např. Babička z Vaší knihovny vydaná roku 2002 je ta stejná, jakou mají v např. v osmi dalších knihovnách.  
 
-| **Záznamy musí mít v rámci Vaší knihovny, jednoznačný identifikátor v poli 001 nebo jednoznačný OAI identifier.** |
+| **Podrobný popis požadavků a doporučení najdete v [Metodice pro zapojení metadatových zdrojů do portálu Knihovny.cz](http://invenio.nusl.cz/record/373491/files/nusl-373491_1.pdf).** |
 | :-----: |
 
-Zvláštní pozornost je třeba věnovat poli **008** (typ dokumentu) a v případě článků poli **773** (zdrojový dokument).
+Zvláštní pozornost je třeba věnovat poli **008** (zejména znakům pro roky vydání a typ dokumentu) a v případě článků poli **773** (zdrojový dokument).
 
 Ze záznamu by mělo být patrné, zda byl vytvořen podle pravidel RDA nebo AACR2 (pozice 18 v návěští MARCu 21: `a` pro AACR2, `i` pro RDA; údaj v podpoli `$e` pole `040`).    
 
@@ -21,7 +21,7 @@ Především je však nutné mít u všech záznamů, které mají své fyzické
 
 | **Záznamy, které nelze dohledat a zobrazit ve Vašem OPACu, nemají být k dohledání a zobrazení ani na portálu Knihovny.cz.** |
 | :----: |
-K případům, kdy se takové záznamy propíšou, může dojít např. u starých vyřazených knih. Jedná se o záznamy **bez pole 996**, které nemají **žádné fyzické jednotky** a **neexistují ani v elektronické podobě** (pro kterou máme pole 856).  
+K případům, kdy se takové záznamy propíšou, může dojít např. u starých vyřazených knih. Jedná se o záznamy **bez pole 996**, které nemají **žádné fyzické jednotky** a **neexistují ani v elektronické podobě** (pro kterou máme pole 856). **Nemůžete-li takové záznamy vyřadit z OAI setu, přiřaďte jim v podpoli 914$a hodnotu cpk0.**
 
 | **Pokud používáte pro své záznamy jiné kódování než UTF-8, je nutné nám to sdělit.** |
 | :-----: |  
