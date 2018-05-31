@@ -12,11 +12,7 @@ Naše deduplikační algoritmy totiž identifikují snáze kvalitní než nekval
 | **Podrobný popis požadavků a doporučení najdete v [Metodice pro zapojení metadatových zdrojů do portálu Knihovny.cz](http://invenio.nusl.cz/record/373491/files/nusl-373491_1.pdf).** |
 | :-----: |
 
-Zvláštní pozornost je třeba věnovat poli **008** (zejména znakům pro roky vydání a typ dokumentu) a v případě článků poli **773** (zdrojový dokument).
-
-Ze záznamu by mělo být patrné, zda byl vytvořen podle pravidel RDA nebo AACR2 (pozice 18 v návěští MARCu 21: `a` pro AACR2, `i` pro RDA; údaj v podpoli `$e` pole `040`).    
-
-Především je však nutné mít u všech záznamů, které mají své fyzické jednotky, **správně vyplněná podpole v poli 996**. Tomu pro jeho důležitost věnována samostatná [podkapitola](996).  
+Především je nutné mít u všech záznamů, které mají své fyzické jednotky, **správně vyplněná podpole v poli 996**. Tomu pro jeho důležitost věnována samostatná [podkapitola](996).  
 
 
 | **Záznamy, které nelze dohledat a zobrazit ve Vašem OPACu, nemají být k dohledání a zobrazení ani na portálu Knihovny.cz.** |
@@ -29,7 +25,7 @@ K případům, kdy se takové záznamy propíšou, může dojít např. u starý
 
 ### Co může (ale taky nemusí) nastat:  
 * K problémům se sklizní může dojít např. i tehdy, má-li Vaše knihovna **více než jednu siglu**. V takovém případě je třeba zvolit jen jednu z nich a používat ji pro záznamy celého Vašeho fondu.  
-* Další překážka může nastat tehdy, provedete-li **změnu mapování** záznamů vzhledem k OAI-PMH. Pokud se ve změněné podobě sklízejí pouze nově přibývající záznamy, je nutné provést **přepublikování všech záznamů** (může nastat v Alephu).
+* Další překážka může nastat tehdy, provedete-li **změnu mapování** záznamů vzhledem k OAI-PMH. Pokud se ve změněné podobě sklízejí pouze nově přibývající záznamy, je nutné provést **přepublikování všech záznamů**.
 &nbsp;  
 
 [Zpět na **Zpřístupnit fond pro sklízení - OAI-PMH**](3.-Zpřístupnit-fond-pro-sklízení---OAI-PMH)  
