@@ -13,7 +13,6 @@
 
 #### [4. Zpřístupnit služby - NCIP](4.-Zpřístupnit-služby---NCIP)
 * [Minimální požadavky](Minimální-požadavky-na-nastavení-NCIPu-pro-zapojení-do-portálu-Knihovny.cz)
-* [Doporučené funkce](Doporučené-služby-NCIPu-pro-zvýšení-komfortu-Vašich-čtenářů)
 * [Zprostředkování plateb](Zprostředkování-plateb-na-portálu-Knihovny.cz)
 
 #### [5. Vytvořit testovací uživatele](5.-Vytvořit-testovací-uživatele)
