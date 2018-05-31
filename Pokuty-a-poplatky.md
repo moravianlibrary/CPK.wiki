@@ -13,4 +13,4 @@ Pokuta či nezaplacený poplatek je dluh, který je vyrovnán zaplacením. Uživ
 
 V některých knihovnách si můžou uživatelé ukládat na konto zálohy, ze kterých jsou v případě potřeby hrazeny zpoplatněné služby knihoven. Uživatel, který má na svém kontě uloženou nějakou částku do budoucna, je tedy "v plusu".  
 
-[Zpět na **Vytvořit testovací uživatele**](5.-Vytvořit-testovací-uživatele)  
+[Zpět na **Zpřístupnit služby - NCIP**](4.-Zpřístupnit-služby---NCIP)
