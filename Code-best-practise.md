@@ -45,7 +45,7 @@ if (! $this->valid()) {
 
 Místo
 ```javascript
-var materials = [
+let materials = [
   'Hydrogen',
   'Helium',
   'Lithium',
@@ -145,15 +145,15 @@ materials.map(({length}) => length); // [8, 6, 7, 9]
 * Destructuring Assignment
 Místo
 ```javascript
-var tmp = getASTNode();
-var op  = tmp.op;
-var lhs = tmp.lhs;
-var rhs = tmp.rhs;
+let tmp = getASTNode();
+let op  = tmp.op;
+let lhs = tmp.lhs;
+let rhs = tmp.rhs;
 ```
 lze použít objektovou destukci
 
 ```javascript
-var { op, lhs, rhs } = getASTNode()
+let { op, lhs, rhs } = getASTNode()
 ```
 
 Tato vlastnost jazyka umožnuje zbavit se zastaralých způsobů psaní boilerplatů
@@ -178,13 +178,13 @@ obj = { x, y }
 Nekombinovat text, proměnné, HTML a funkce dohromady. 
 
 ```javascript
-var message = "Hello " + customer.name + ",\n";
+let message = "Hello " + customer.name + ",\n";
 ```
 
 Ale využít Template Literals
 
 ```javascript
-var message = `Hello ${customer.name}`
+let message = `Hello ${customer.name}`
 ```
 
 To samé lze využit pro velké konstukce s HTML5 elementem template.
