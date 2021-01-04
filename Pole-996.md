@@ -24,7 +24,7 @@ Pokud ve svém systému vedete i očekávaná, dosud nedodaná čísla periodik,
 ### Rozpis podpolí 996
 | _podp._ | _účel_ | _příklad_ | _popis_ |
 | :-----: | ----- | ----- | ----- |
-| **`b`** | **čárový kód** | `2610001234` | Jednoznačný identifikátor v rámci jedné instituce. |
+| **`b`** | **ID jednotky** | `2610001234` | Jednoznačný identifikátor v rámci jedné instituce (např. čárový kód). |
 | **`c`** | **skladová signatura** | `2-1234.567` | Pokud používáte pouze jednu signaturu, stačí uvést jen ji. |
 | **`h`** | **signatura volného výběru** | `616.37 KAR` | Signatura pro řazení knih na regálech volně přístupných pro uživatele. |
 | **`d`** | **rozpis svazku** | `Díl A-M`<br> `2014 27 253`<br> `roč. 23 (2012), 1-52 + příl.`  | Pouze k zobrazení pro čtenáře.<br>Vícesvazková díla popisovaná shora.<br>Konvence pro seriály: rok, ročník, svazek (odpovídá podpolím `$y` `$v` `$i`) + příp. zpřesnění a doplněné návěští. |
